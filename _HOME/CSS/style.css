@@ -2,6 +2,8 @@
 html {
     font-family: "Copperplate Gothic Light", sans-serif;
     width: 100%;
+cursor: url("../Images/CURSOR.png") 17 5, auto;
+
 }
 
 body {
@@ -142,7 +144,7 @@ button {
 #game {
     display: none;
 }
+*{
+    cursor: url("../Images/CURSOR.png") 17 5, auto;
 
-#hidden{
-    display: none;
 }
