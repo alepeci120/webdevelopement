@@ -2,7 +2,6 @@
 html {
     font-family: "Copperplate Gothic Light", sans-serif;
     width: 100%;
-    cursor: url("CURSOR.png")17 5, auto;
 
 }
 
@@ -40,8 +39,6 @@ a {
 
 a:hover {
     color: lightgray;
-    cursor: url("CURSOR.png")17 5, auto;
-
 }
 
 p {
@@ -140,7 +137,9 @@ button {
     transform: scale(1.08);
 }
 
-
+#game {
+    display: none;
+}
 *{
-
+    cursor:url("../Images/CURSOR.png")17 5,auto;
 }
