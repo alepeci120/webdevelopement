@@ -2,7 +2,6 @@
 html {
     font-family: "Copperplate Gothic Light", sans-serif;
     width: 100%;
-cursor: url("../Images/CURSOR.png") 17 5, auto;
 
 }
 
@@ -36,7 +35,6 @@ nav > p {
 a {
     color: white;
     text-decoration: none;
-    cursor: url("../Images/CURSOR.png") 17 5, auto;
 }
 
 a:hover {
@@ -101,7 +99,6 @@ button {
     border: none;
     border-radius: 8px;
     font-weight: bold;
-    cursor: pointer;
 }
 
 #menu {
@@ -132,7 +129,6 @@ button {
     background: #36bd50;
     height: 80px;
     font-size: 18px;
-    cursor: url("../Images/CURSOR.png") 17 5, auto;
     transition: 0.2s;
 }
 
@@ -141,10 +137,8 @@ button {
     transform: scale(1.08);
 }
 
-#game {
-    display: none;
-}
+
 *{
-    cursor: url("../Images/CURSOR.png") 17 5, auto;
+    cursor: url("../Images/CURSOR.png"), auto;
 
 }
