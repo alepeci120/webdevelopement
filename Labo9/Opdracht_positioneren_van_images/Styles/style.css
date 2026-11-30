@@ -1,0 +1,20 @@
+article{
+    border: 2px solid #000;
+margin: 10px;
+    float: left;
+    padding: 10px;
+    font-size: 1.25em;
+}
+
+article:nth-of-type(odd) p img {
+    float: left;
+}
+article:nth-of-type(even) p img {
+    float: right;
+    margin-inline-start: 10px;
+}
+
+
+img{
+    margin-inline-end: 10px;
+}
