@@ -2,6 +2,7 @@
 html {
     font-family: "Copperplate Gothic Light", sans-serif;
     width: 100%;
+    cursor: url("CURSOR.png")17 5, auto;
 
 }
 
@@ -39,6 +40,8 @@ a {
 
 a:hover {
     color: lightgray;
+    cursor: url("CURSOR.png")17 5, auto;
+
 }
 
 p {
@@ -139,6 +142,5 @@ button {
 
 
 *{
-    cursor: url("../Images/CURSOR.png"), auto;
 
 }
